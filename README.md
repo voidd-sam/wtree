@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.svg" alt="wtree" width="420">
+<img src="assets/logo.svg" alt="wtree" width="350">
 
 ![banner](assets/banner.png)
 
