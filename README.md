@@ -1,10 +1,10 @@
 <div align="center">
 
-# wtree
+<img src="assets/logo.svg" alt="wtree" width="420">
 
 ![banner](assets/banner.png)
 
-A file and directory tree viewer for linux written in Rust, with no external dependencies.
+> A file and directory tree viewer for linux written in Rust, with no external dependencies.
 
 </div>
 
