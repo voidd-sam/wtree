@@ -4,7 +4,7 @@
 
 > A file and directory tree viewer for linux written in Rust, with no external dependencies.
 
-![banner](assets/banner.png)
+![banner](assets/wtree-banner.png)
 
 </div>
 
