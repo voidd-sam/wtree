@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.svg" alt="wtree" width="340">
+<img src="assets/logo.svg" alt="wtree" width="260">
 
 ---
 
